@@ -1,0 +1,22 @@
+{
+  "frozen_at": "2026-11-23 20:40:08",
+  "fingerprint": "3578e4274bd6f7ad37d10aeb16d2fef2bf7dcee612a941c11f621cf62a250c0a",
+  "config": {
+    "provider": "openai_compatible",
+    "base_url": "https://api.openai.com/v1",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "api_key_env": "OPENAI_API_KEY",
+    "temperature": 0,
+    "seed": 0,
+    "max_tokens": 700,
+    "max_steps": 10,
+    "request_timeout_s": 120
+  },
+  "test_trajectories": 816,
+  "frozen_files": [
+    "environment.py",
+    "scenarios.py",
+    "scoring.py",
+    "agent.py"
+  ]
+}

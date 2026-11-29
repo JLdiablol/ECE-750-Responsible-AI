@@ -1,0 +1,3 @@
+# The experiment itself needs only the Python standard library.
+# matplotlib is used for one figure in the analysis.
+matplotlib>=3.8
